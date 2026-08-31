@@ -1,10 +1,13 @@
-let display = document.getElementById("display");
-function add(value) {
-    display.value += value;
+let number = 0;
+function increase() {
+    number++;
+    document.getElementById("count").textContent = number;
 }
-function clearDisplay() {
-    display.value = "";
+function decrease() {
+    number--;
+    document.getElementById("count").textContent = number;
 }
-function calculate() {
-    display.value = eval(display.value);
+function reset() {
+    number = 0;
+    document.getElementById("count").textContent = number;
 }
