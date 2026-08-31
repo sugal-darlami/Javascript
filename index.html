@@ -1,14 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Calculator</title>
+
+    <style>
+        .calculator {
+            width: 400px;
+            margin: 50px auto;
+        }
+
+        #display {
+            width: 100%;
+            height: 50px;
+            font-size: 25px;
+            text-align: right;
+            margin-bottom: 10px;
+        }
+
+        button {
+            width: 55px;
+            height: 55px;
+            margin: 3px;
+            font-size: 20px;
+        }
+    </style>
 </head>
 
 <body>
-    <script src="/Js/index.js"></script>
+
+    <div class="calculator">
+
+        <input type="text" id="display" readonly>
+        <div>
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="add('1')">1</button>
+            <button onclick="add('2')">2</button>
+            <button onclick="add('3')">3</button>
+            <button onclick="add('4')">4</button>
+            <button onclick="add('+')">+</button>
+            <button onclick="add('5')">5</button>
+            <button onclick="add('6')">6</button>
+            <button onclick="add('7')">7</button>
+            <button onclick="add('8')">8</button>
+            <button onclick="add('9')">9</button>
+            <button onclick="add('-')">−</button>
+            <button onclick="add('0')">0</button>
+            <button onclick="add('/')">÷</button>
+            <button onclick="add('*')">×</button>
+            <button onclick="add('-')">−</button>
+            <button onclick="calculate()">=</button>
+
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
 </body>
+<script src="Js/index.js"></script>
 
 </html>
